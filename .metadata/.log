@@ -1,0 +1,40 @@
+!SESSION 2026-02-24 15:12:42.531 -----------------------------------------------
+eclipse.buildId=Version 2.0.0
+java.version=21.0.8
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_US
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 -data D:\TaiLieu\HK VIII 2026\HeThongNhungIOT\STM32WorkS\LeHoangAnh_HeThongNhungIOT
+
+!ENTRY com.st.stm32cube.ide.mcu.informationcenter 1 1 2026-02-24 15:12:49.773
+!MESSAGE Log4j2 initialized with config file D:\TaiLieu\HK VIII 2026\HeThongNhungIOT\STM32WorkS\LeHoangAnh_HeThongNhungIOT\.metadata\.log4j2.xml
+
+!ENTRY com.st.stm32cube.ide.mcu.ide 1 1 2026-02-24 15:12:54.158
+!MESSAGE Started RMI Server, listening on port 41337
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-02-24 15:12:55.669
+!MESSAGE Executed PowerShell command powershell.exe -Command "Get-CimInstance -ClassName Win32_SerialPort | Select-Object -ExpandProperty DeviceID":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-02-24 15:12:55.671
+!MESSAGE port: 
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-02-24 15:40:27.708
+!MESSAGE Indexed 'Bai5_NgoaiViGIPO' (3 sources, 53 headers) in 1.5 sec: 1,954 declarations; 2,863 references; 0 unresolved inclusions; 2 syntax errors; 2 unresolved names (0.042%)
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-02-24 16:04:02.754
+!MESSAGE Indexed 'Bai6_LapTrinhChoThuVienGPIO' (3 sources, 53 headers) in 0.391 sec: 1,954 declarations; 2,863 references; 0 unresolved inclusions; 2 syntax errors; 2 unresolved names (0.042%)
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-02-24 16:14:51.334
+!MESSAGE Indexed 'Bai6_LapTrinhChoThuVienGPIO' (3 sources, 53 headers) in 0.209 sec: 1,954 declarations; 2,863 references; 0 unresolved inclusions; 2 syntax errors; 2 unresolved names (0.042%)
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-02-24 16:17:09.656
+!MESSAGE Indexed 'Bai6_LapTrinhChoThuVienGPIO' (7 sources, 63 headers) in 0.489 sec: 3,375 declarations; 6,565 references; 0 unresolved inclusions; 2 syntax errors; 2 unresolved names (0.02%)
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-02-24 16:30:34.183
+!MESSAGE Indexed 'Bai8_CauHinhNgatChoChanGPIO' (3 sources, 53 headers) in 0.322 sec: 1,954 declarations; 2,863 references; 0 unresolved inclusions; 2 syntax errors; 2 unresolved names (0.042%)
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-02-24 16:32:49.991
+!MESSAGE Indexed 'Bai8_CauHinhNgatChoChanGPIO' (3 sources, 53 headers) in 0.192 sec: 1,954 declarations; 2,863 references; 0 unresolved inclusions; 2 syntax errors; 2 unresolved names (0.042%)
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-02-24 16:41:22.037
+!MESSAGE Indexed 'Bai10_LapTrinhThuVienAPIsChoNgoaiViSPI' (3 sources, 53 headers) in 0.201 sec: 1,954 declarations; 2,863 references; 0 unresolved inclusions; 2 syntax errors; 2 unresolved names (0.042%)
